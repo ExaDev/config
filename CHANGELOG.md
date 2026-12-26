@@ -1,3 +1,9 @@
+## [2.1.5](https://github.com/ExaDev/config/compare/v2.1.4...v2.1.5) (2026-12-26)
+
+### Continuous Integration
+
+* run on GitHub-hosted runners ([23a309f](https://github.com/ExaDev/config/commit/23a309ff5553ca72048d7e5ce5c488d87a481ee2))
+
 ## [2.1.4](https://github.com/ExaDev/config/compare/v2.1.3...v2.1.4) (2026-10-29)
 
 ### Documentation
